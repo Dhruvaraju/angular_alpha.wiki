@@ -1,2 +1,2 @@
-- Home
-- State-Management
+- [Home](https://github.com/Dhruvaraju/angular_alpha/wiki)
+- [State-Management](https://github.com/Dhruvaraju/angular_alpha/wiki/NGRX-and-State-Management)
